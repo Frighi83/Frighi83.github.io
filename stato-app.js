@@ -7,7 +7,7 @@
 //  Nomi possibili: "blockflare", "flicker", "hopbonk", "assistix"
 // ============================================================
 
-var PRESTO = ["flicker", "assistix"];
+var PRESTO = ["assistix"];
 
 // ---- da qui in giù non serve toccare niente ----
 (function () {
