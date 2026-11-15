@@ -4,10 +4,10 @@
 //  mostrare "Disponibile a breve" invece di "Scarica su Google Play".
 //  Quando un'app esce sul Play Store, cancella il suo nome
 //  (con le virgolette e la virgola).
-//  Nomi possibili: "blockflare", "flicker", "hopbonk", "assistix"
+//  Nomi possibili: "blockflare", "flicker", "hopbonk", "assistix", "laureando"
 // ============================================================
 
-var PRESTO = [];
+var PRESTO = ["laureando"];
 
 // ---- da qui in giù non serve toccare niente ----
 (function () {
