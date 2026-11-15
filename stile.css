@@ -56,9 +56,9 @@ h2.sezione small{display:block;font-size:.95rem;font-weight:400;color:var(--grig
 .scheda h3{margin:0}
 .elenco{padding-left:1.2em}
 @media (max-width:600px){.galleria img{height:240px}.galleria.orizz img{height:150px}.barra nav .voce{display:none}}
-#assistix .testa{margin-top:18px}
-#assistix .testa>div{padding-top:6px}
-#assistix .icona{width:72px;height:72px;border-radius:18px;border:0}
+#assistix .testa,#laureando .testa{margin-top:18px}
+#assistix .testa>div,#laureando .testa>div{padding-top:6px}
+#assistix .icona,#laureando .icona{width:72px;height:72px;border-radius:18px;border:0}
 
 .dettagli{margin-top:12px;border:1px solid var(--bordo);border-radius:14px;background:var(--carta2)}
 .dettagli summary{cursor:pointer;list-style:none;padding:10px 14px;font-weight:700;color:var(--accento);display:flex;align-items:center;gap:8px}
@@ -73,8 +73,6 @@ h2.sezione small{display:block;font-size:.95rem;font-weight:400;color:var(--grig
 .galleria::-webkit-scrollbar{height:6px}
 .galleria::-webkit-scrollbar-track{background:transparent}
 .galleria::-webkit-scrollbar-thumb{background:#3a4180;border-radius:999px}
-#assistix{max-width:760px;margin-left:auto;margin-right:auto}
-.griglia:has(#assistix){display:block}
 
 .pagina-app{max-width:860px;padding-top:24px}
 .titolo-app{margin:0 0 2px;font-size:1.6rem;line-height:1.2}
@@ -91,3 +89,6 @@ h2.sezione small{display:block;font-size:.95rem;font-weight:400;color:var(--grig
 /* scritte: carattere Outfit e titolo sfumato come il logo */
 .eroe h1{font-weight:800;font-size:clamp(2.6rem,7vw,4.2rem);letter-spacing:-.03em;background:linear-gradient(120deg,#ffffff 0%,#dbe4ff 35%,#b9a4ff 75%,#a274ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2.sezione,.app h3,.titolo-app{font-weight:700}
+
+/* sezione App: stesse colonne dei giochi, una scheda a fianco all'altra */
+.griglia.app2{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
